@@ -45,9 +45,13 @@ namespace UnityPlus.Serialization.Descriptors
 
         private readonly IMemberInfo[] _members;
 
-        public GameObjectDescriptor()
+        public GameObjectDescriptor() : this( includeChildren: true )
         {
-            _members = new IMemberInfo[]
+        }
+
+        public GameObjectDescriptor( bool includeChildren )
+        {
+            var members = new List<IMemberInfo>
             {
                 new PropertyMember( "name", typeof( string ), ( t ) => ((GameObject)t).name, ( ref object t, object v ) => ((GameObject)t).name = (string)v ),
                 new PropertyMember( "layer", typeof( int ), ( t ) => ((GameObject)t).layer, ( ref object t, object v ) => ((GameObject)t).layer = (int)v ),
@@ -55,10 +59,17 @@ namespace UnityPlus.Serialization.Descriptors
                 new PropertyMember( "is_static", typeof( bool ), ( t ) => ((GameObject)t).isStatic, ( ref object t, object v ) => ((GameObject)t).isStatic = (bool)v ),
                 // Virtual Containers
                 new VirtualListMember( KeyNames.COMPONENTS, typeof( ComponentCollection ), new ComponentSequenceDescriptor(), t => new ComponentCollection( (GameObject)t ) ),
-                new VirtualListMember( KeyNames.CHILDREN, typeof( ChildCollection ), new ChildSequenceDescriptor(), t => new ChildCollection( (GameObject)t ) ),
-                // Activation (Must be last)
-                new PropertyMember( "is_active", typeof( bool ), ( t ) => ((GameObject)t).activeSelf, ( ref object t, object v ) => ((GameObject)t).SetActive( (bool)v ) ),
             };
+
+            if( includeChildren )
+            {
+                members.Add( new VirtualListMember( KeyNames.CHILDREN, typeof( ChildCollection ), new ChildSequenceDescriptor(), t => new ChildCollection( (GameObject)t ) ) );
+            }
+
+            // Activation (Must be last)
+            members.Add( new PropertyMember( "is_active", typeof( bool ), ( t ) => ((GameObject)t).activeSelf, ( ref object t, object v ) => ((GameObject)t).SetActive( (bool)v ) ) );
+
+            _members = members.ToArray();
         }
 
         // Steps:

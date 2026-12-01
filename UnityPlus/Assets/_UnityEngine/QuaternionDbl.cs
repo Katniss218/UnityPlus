@@ -1,12 +1,15 @@
 ﻿using System;
 using System.Globalization;
 using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
 
 namespace UnityEngine
 {
     /// <summary>
     /// A double-precision <see cref="Quaternion"/>.
     /// </summary>
+    [StructLayout( LayoutKind.Sequential )]
+    [Serializable]
     public struct QuaternionDbl : IEquatable<Quaternion>, IEquatable<QuaternionDbl>, IFormattable
     {
         const double radToDeg = 180.0 / Math.PI;
@@ -94,51 +97,56 @@ namespace UnityEngine
         public void Normalize()
         {
             double magn = magnitude;
-            this.x /= magn;
-            this.y /= magn;
-            this.z /= magn;
-            this.w /= magn;
+            if( magn > 1e-15 )
+            {
+                double invMagn = 1.0 / magn;
+                this.x *= invMagn;
+                this.y *= invMagn;
+                this.z *= invMagn;
+                this.w *= invMagn;
+            }
+            else
+            {
+                this = identity;
+            }
         }
 
-        /// <summary>
-        /// Returns a quaternion with its length (norm) set to 1.
-        /// </summary>
         public QuaternionDbl normalized
         {
-            get
-            {
-                double magn = this.magnitude;
-
-                return new QuaternionDbl(
-                    x / magn,
-                    y / magn,
-                    z / magn,
-                    w / magn );
-            }
+            [MethodImpl( MethodImplOptions.AggressiveInlining )]
+            get => Normalize( this );
         }
 
         [MethodImpl( MethodImplOptions.AggressiveInlining )]
         public static QuaternionDbl Normalize( QuaternionDbl value )
         {
             double magn = value.magnitude;
-
-            return new QuaternionDbl(
-                value.x / magn,
-                value.y / magn,
-                value.z / magn,
-                value.w / magn );
+            if( magn > 1e-15 )
+            {
+                double invMagn = 1.0 / magn;
+                return new QuaternionDbl(
+                    value.x * invMagn,
+                    value.y * invMagn,
+                    value.z * invMagn,
+                    value.w * invMagn );
+            }
+            return identity;
         }
 
         [MethodImpl( MethodImplOptions.AggressiveInlining )]
         public Quaternion NormalizeToQuaternion()
         {
-            double magn = this.magnitude;
-
-            return new Quaternion(
-                (float)(x / magn),
-                (float)(y / magn),
-                (float)(z / magn),
-                (float)(w / magn) );
+            double magn = magnitude;
+            if( magn > 1e-15 )
+            {
+                double invMagn = 1.0 / magn;
+                return new Quaternion(
+                    (float)(x * invMagn),
+                    (float)(y * invMagn),
+                    (float)(z * invMagn),
+                    (float)(w * invMagn) );
+            }
+            return Quaternion.identity;
         }
 
         /// <summary>
@@ -156,39 +164,40 @@ namespace UnityEngine
         [MethodImpl( MethodImplOptions.AggressiveInlining )]
         public static QuaternionDbl AngleAxis( double angle, Vector3Dbl axis )
         {
-            if( axis.sqrMagnitude == 0.0f )
-            {
-                return QuaternionDbl.identity;
-            }
+            double sqrMag = axis.sqrMagnitude;
+            if( sqrMag < 1e-30 )
+                return identity;
 
-            angle *= degToRad;
-            angle *= 0.5f; // Quaternions use half angles.
-            Vector3Dbl axisSin = axis.normalized * Math.Sin( angle );
+            double halfAngle = angle * degToRad * 0.5;
+            Vector3Dbl unitAxis = axis / Math.Sqrt( sqrMag );
+            Vector3Dbl axisSin = unitAxis * Math.Sin( halfAngle );
 
-            return new QuaternionDbl( axisSin.x, axisSin.y, axisSin.z, Math.Cos( angle ) ).normalized;
+            return new QuaternionDbl( axisSin.x, axisSin.y, axisSin.z, Math.Cos( halfAngle ) );
         }
 
         [MethodImpl( MethodImplOptions.AggressiveInlining )]
         public void ToAngleAxis( out double angle, out Vector3Dbl axis )
         {
-            // https://www.euclideanspace.com/maths/geometry/rotations/conversions/quaternionToAngle/index.htm
-
-            const double epsilon = 0.000001;
-
-            angle = 2.0 * Math.Acos( this.w ); // angle
-            double den = Math.Sqrt( 1.0 - (this.w * this.w) );
-
-            angle *= radToDeg;
-
-            if( den < epsilon )
+            QuaternionDbl q = normalized;
+            if( q.w < 0.0 )
             {
-                // This occurs when the angle is zero. Not a problem, just set an arbitrary normalized axis.
+                q.x = -q.x;
+                q.y = -q.y;
+                q.z = -q.z;
+                q.w = -q.w;
+            }
+
+            double clampedW = Math.Clamp( q.w, -1.0, 1.0 );
+            angle = 2.0 * Math.Acos( clampedW ) * radToDeg;
+
+            double den = Math.Sqrt( Math.Max( 0.0, 1.0 - clampedW * clampedW ) );
+            if( den < 1e-12 )
+            {
                 axis = Vector3Dbl.forward;
                 return;
             }
 
-            axis = new Vector3Dbl( this.x / den, this.y / den, this.z / den );
-
+            axis = new Vector3Dbl( q.x / den, q.y / den, q.z / den );
         }
 
         /// <summary>
@@ -229,74 +238,83 @@ namespace UnityEngine
             return new QuaternionDbl( qx, qy, qz, qw ); // possibly needs normalizing??
         }
 
-        [MethodImpl( MethodImplOptions.AggressiveInlining )]
         public static QuaternionDbl LookRotation( Vector3Dbl forward, Vector3Dbl up )
         {
-            // https://stackoverflow.com/questions/52413464/look-at-quaternion-using-up-vector
-            forward.Normalize();
+            double fwdSqrMag = forward.sqrMagnitude;
+            if( fwdSqrMag < 1e-30 )
+                return identity;
 
-            // First matrix column
-            Vector3Dbl sideAxis = Vector3Dbl.Normalize( Vector3Dbl.Cross( up, forward ) );
-            // Second matrix column
-            Vector3Dbl rotatedUp = Vector3Dbl.Cross( forward, sideAxis );
-            // Third matrix column
-            Vector3Dbl lookAt = forward;
+            Vector3Dbl lookAt = forward / Math.Sqrt( fwdSqrMag );
 
-            // Sums of matrix main diagonal elements
-            double trace1 = 1.0 + sideAxis.x - rotatedUp.y - lookAt.z;
-            double trace2 = 1.0 - sideAxis.x + rotatedUp.y - lookAt.z;
-            double trace3 = 1.0 - sideAxis.x - rotatedUp.y + lookAt.z;
-
-            // If orthonormal vectors forms identity matrix, then return identity rotation
-            if( trace1 + trace2 + trace3 < 0.00000001 )
+            Vector3Dbl sideRaw = Vector3Dbl.Cross( up, lookAt );
+            double sideSqrMag = sideRaw.sqrMagnitude;
+            if( sideSqrMag < 1e-30 )
             {
-                return Quaternion.identity;
+                Vector3Dbl fallbackUp = Math.Abs( lookAt.y ) < 0.9 ? Vector3Dbl.up : Vector3Dbl.forward;
+                sideRaw = Vector3Dbl.Cross( fallbackUp, lookAt );
+                sideSqrMag = sideRaw.sqrMagnitude;
             }
 
-            // Choose largest diagonal
-            if( trace1 + 0.00000001 > trace2 && trace1 + 0.00000001 > trace3 )
+            Vector3Dbl sideAxis = sideRaw / Math.Sqrt( sideSqrMag );
+            Vector3Dbl rotatedUp = Vector3Dbl.Cross( lookAt, sideAxis );
+
+            double trace = sideAxis.x + rotatedUp.y + lookAt.z;
+            if( trace > 0.0 )
             {
-                double s = Math.Sqrt( trace1 ) * 2.0;
+                double s = 0.5 / Math.Sqrt( trace + 1.0 );
+                return new QuaternionDbl(
+                    (rotatedUp.z - lookAt.y) * s,
+                    (lookAt.x - sideAxis.z) * s,
+                    (sideAxis.y - rotatedUp.x) * s,
+                    0.25 / s ).normalized;
+            }
+            else if( sideAxis.x >= rotatedUp.y && sideAxis.x >= lookAt.z )
+            {
+                double s = 2.0 * Math.Sqrt( Math.Max( 0.0, 1.0 + sideAxis.x - rotatedUp.y - lookAt.z ) );
                 return new QuaternionDbl(
                     0.25 * s,
                     (rotatedUp.x + sideAxis.y) / s,
                     (lookAt.x + sideAxis.z) / s,
-                    (rotatedUp.z - lookAt.y) / s );
+                    (rotatedUp.z - lookAt.y) / s ).normalized;
             }
-            else if( trace2 + 0.00000001 > trace1 && trace2 + 0.00000001 > trace3 )
+            else if( rotatedUp.y >= lookAt.z )
             {
-                double s = Math.Sqrt( trace2 ) * 2.0;
+                double s = 2.0 * Math.Sqrt( Math.Max( 0.0, 1.0 + rotatedUp.y - sideAxis.x - lookAt.z ) );
                 return new QuaternionDbl(
                     (rotatedUp.x + sideAxis.y) / s,
                     0.25 * s,
                     (lookAt.y + rotatedUp.z) / s,
-                    (lookAt.x - sideAxis.z) / s );
+                    (lookAt.x - sideAxis.z) / s ).normalized;
             }
             else
             {
-                double s = Math.Sqrt( trace3 ) * 2.0;
+                double s = 2.0 * Math.Sqrt( Math.Max( 0.0, 1.0 + lookAt.z - sideAxis.x - rotatedUp.y ) );
                 return new QuaternionDbl(
                     (lookAt.x + sideAxis.z) / s,
                     (lookAt.y + rotatedUp.z) / s,
                     0.25 * s,
-                    (sideAxis.y - rotatedUp.x) / s );
+                    (sideAxis.y - rotatedUp.x) / s ).normalized;
             }
         }
 
-        [MethodImpl( MethodImplOptions.AggressiveInlining )]
-        public static QuaternionDbl FromToRotation( Vector3Dbl fromRotation, Vector3Dbl toRotation )
+        public static QuaternionDbl FromToRotation( Vector3Dbl fromDirection, Vector3Dbl toDirection )
         {
-            // https://stackoverflow.com/questions/1171849/finding-quaternion-representing-the-rotation-from-one-vector-to-another
-            double kCosTheta = Vector3Dbl.Dot( fromRotation, toRotation );
-            double k = Math.Sqrt( fromRotation.sqrMagnitude * toRotation.sqrMagnitude );
+            double fromLenSq = fromDirection.sqrMagnitude;
+            double toLenSq = toDirection.sqrMagnitude;
+            double k = Math.Sqrt( fromLenSq * toLenSq );
+            if( k < 1e-15 )
+                return identity;
 
-            /*if( kCosTheta / k == -1 )
+            double kCosTheta = Vector3Dbl.Dot( fromDirection, toDirection );
+            if( kCosTheta <= -k * (1.0 - 1e-12) )
             {
-                // 180 degree rotation around any orthogonal vector
-                return new QuaternionDbl( 0, Vector3Dbl.Orthogonal( fromRotation ).normalized ).normalized;
-            }*/
+                Vector3Dbl nFrom = fromDirection / Math.Sqrt( fromLenSq );
+                Vector3Dbl refAxis = Math.Abs( nFrom.x ) < 0.9 ? Vector3Dbl.right : Vector3Dbl.up;
+                Vector3Dbl ortho = Vector3Dbl.Cross( nFrom, refAxis ).normalized;
+                return new QuaternionDbl( ortho.x, ortho.y, ortho.z, 0.0 );
+            }
 
-            Vector3Dbl cross = Vector3Dbl.Cross( fromRotation, toRotation );
+            Vector3Dbl cross = Vector3Dbl.Cross( fromDirection, toDirection );
             return new QuaternionDbl( cross.x, cross.y, cross.z, kCosTheta + k ).normalized;
         }
 
@@ -318,8 +336,8 @@ namespace UnityEngine
         [MethodImpl( MethodImplOptions.AggressiveInlining )]
         public static double Angle( QuaternionDbl a, QuaternionDbl b )
         {
-            double dot = QuaternionDbl.Dot( a, b );
-            return Math.Acos( Math.Min( Math.Abs( dot ), 1f ) ) * 2f * radToDeg;
+            double dot = Dot( a, b );
+            return Math.Acos( Math.Min( Math.Abs( dot ), 1.0 ) ) * 2.0 * radToDeg;
         }
 
         /// <summary>

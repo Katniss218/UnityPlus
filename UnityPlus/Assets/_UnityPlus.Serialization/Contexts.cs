@@ -37,6 +37,16 @@ namespace UnityPlus.Serialization
         /// Extend this interface to create a shorthand alias.
         /// </summary>
         public interface Array<TElementContext> : IContext where TElementContext : IContext { }
+
+        // --- Components ---
+
+        public static class GameObject
+        {
+            /// <summary>
+            /// Serializes a <see cref="UnityEngine.GameObject"/> without its child transforms (skips KeyNames.CHILDREN).
+            /// </summary>
+            public interface NoChildren : IContext { }
+        }
     }
 
     // Implementers are encouraged to create their own context marker types in an analogous way when necessary.

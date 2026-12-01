@@ -2,11 +2,11 @@
 
 namespace UnityEngine
 {
-	/// <summary>
-	/// An arbitrary-size matrix with M rows and N columns. <br/>
-	/// Also an arbitrary-size row or column vector.
-	/// </summary>
-	public struct MatrixMxN
+    /// <summary>
+    /// An arbitrary-size matrix with M rows and N columns. <br/>
+    /// Also an arbitrary-size row or column vector.
+    /// </summary>
+    public struct MatrixMxN
 	{
 		private float[] _data;
 

@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 997
   m_ShowMode: 4
-  m_Title: Test Runner
+  m_Title: Project
   m_RootView: {fileID: 6}
   m_MinSize: {x: 875, y: 371}
   m_MaxSize: {x: 10000, y: 10000}
@@ -75,7 +75,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 200}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 87
+  controlID: 79
 --- !u!114 &4
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -126,7 +126,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 200}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 21
+  controlID: 46
 --- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -222,7 +222,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 200}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 121
+  controlID: 77
 --- !u!114 &10
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -247,7 +247,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 200}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 0
-  controlID: 86
+  controlID: 78
 --- !u!114 &11
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -321,8 +321,8 @@ MonoBehaviour:
     y: 0
     width: 450
     height: 947
-  m_MinSize: {x: 100, y: 100}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 101, y: 121}
+  m_MaxSize: {x: 4001, y: 4021}
   m_ActualView: {fileID: 22}
   m_Panes:
   - {fileID: 21}
@@ -385,7 +385,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 08570000
     m_LastClickedID: 22280
-    m_ExpandedIDs: 0000000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000ae510000b0510000
+    m_ExpandedIDs: 000000008c5100008e51000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -413,7 +413,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: 0000000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000ae510000b0510000
+    m_ExpandedIDs: 000000008c5100008e51000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -525,7 +525,7 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 24}
     m_SelectedIDs: 0e570000
     m_LastClickedID: 22286
-    m_ExpandedIDs: 0000000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000ae510000b0510000
+    m_ExpandedIDs: 000000008c5100008e51000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -553,21 +553,21 @@ MonoBehaviour:
     scrollPos: {x: 0, y: 550}
     m_SelectedIDs: 
     m_LastClickedID: 0
-    m_ExpandedIDs: ffffffff0000000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000ae510000b0510000
+    m_ExpandedIDs: ffffffff000000008c5100008e51000090510000925100009451000096510000985100009a5100009c5100009e510000a0510000a2510000a4510000a6510000a8510000aa510000ac510000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
+      m_Name: AssetFormatRegistry
+      m_OriginalName: AssetFormatRegistry
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 0
         height: 0
-      m_UserData: 0
+      m_UserData: 2534
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 11
+      m_OriginalEventType: 0
       m_IsRenamingFilename: 1
       m_ClientGUIView: {fileID: 4}
     m_SearchString: 
@@ -640,9 +640,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs: 360e0000
+      m_SelectedIDs: e6090000
       m_LastClickedID: 0
-      m_ExpandedIDs: 5ceaffffdaedffff4aeeffff5aefffffcaefffffbcf1ffffd4f2ffff46f4ffffb0f7ffff34fbffff
+      m_ExpandedIDs: 34fbffff
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -2052,7 +2052,7 @@ MonoBehaviour:
     m_CachedPref: 160
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
-  m_LastInspectedObjectInstanceID: 3638
+  m_LastInspectedObjectInstanceID: 2534
   m_LastVerticalScrollValue: 0
   m_GlobalObjectId: 
   m_InspectorMode: 0
@@ -2088,7 +2088,7 @@ MonoBehaviour:
     m_LastAppliedPresetName: Default
     m_SaveData: []
   m_Spl:
-    ID: 151
+    ID: 152
     splitterInitialOffset: 710
     currentActiveSplitter: -1
     realSizes:
@@ -3895,9 +3895,9 @@ MonoBehaviour:
       uniqueId: '[UnityPlus][suite]'
       name: UnityPlus
       fullName: UnityPlus
-      resultStatus: 1
-      duration: 0.1571916
-      messages: 
+      resultStatus: 2
+      duration: 2.1547532
+      messages: One or more child tests had errors
       output: 
       stacktrace: 
       notRunnable: 0
@@ -3911,9 +3911,9 @@ MonoBehaviour:
       uniqueId: '[EditMode.dll][suite]'
       name: EditMode.dll
       fullName: E:/GIT/UnityPlus/UnityPlus/Library/ScriptAssemblies/EditMode.dll
-      resultStatus: 1
-      duration: 0.1379648
-      messages: 
+      resultStatus: 2
+      duration: 2.143655
+      messages: One or more child tests had errors
       output: 
       stacktrace: 
       notRunnable: 0
@@ -4095,9 +4095,9 @@ MonoBehaviour:
       uniqueId: EditMode.dll/[Neoserialization][suite]
       name: Neoserialization
       fullName: Neoserialization
-      resultStatus: 0
-      duration: 0
-      messages: 
+      resultStatus: 2
+      duration: 2.142205
+      messages: One or more child tests had errors
       output: 
       stacktrace: 
       notRunnable: 0
@@ -4111,9 +4111,9 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/[EditMode][Neoserialization.V4][suite]
       name: V4
       fullName: Neoserialization.V4
-      resultStatus: 0
-      duration: 0
-      messages: 
+      resultStatus: 2
+      duration: 2.1380174
+      messages: One or more child tests had errors
       output: 
       stacktrace: 
       notRunnable: 0
@@ -4413,9 +4413,9 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/[EditMode][Neoserialization.V4.FailureTests][suite]
       name: FailureTests
       fullName: Neoserialization.V4.FailureTests
-      resultStatus: 0
-      duration: 0
-      messages: 
+      resultStatus: 2
+      duration: 1.684024
+      messages: One or more child tests had errors
       output: 
       stacktrace: 
       notRunnable: 0
@@ -4429,8 +4429,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_BadTypeHeader_IgnoredOrNull]
       name: Deserialize_BadTypeHeader_IgnoredOrNull
       fullName: Neoserialization.V4.FailureTests.Deserialize_BadTypeHeader_IgnoredOrNull
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.0371506
       messages: 
       output: 
       stacktrace: 
@@ -4446,8 +4446,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_CircularReference_WhenNotAllowed_Throws]
       name: Deserialize_CircularReference_WhenNotAllowed_Throws
       fullName: Neoserialization.V4.FailureTests.Deserialize_CircularReference_WhenNotAllowed_Throws
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.3292544
       messages: 
       output: 
       stacktrace: 
@@ -4463,8 +4463,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_IEnumerableWithoutPolymorphism_Throws]
       name: Deserialize_IEnumerableWithoutPolymorphism_Throws
       fullName: Neoserialization.V4.FailureTests.Deserialize_IEnumerableWithoutPolymorphism_Throws
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1394405
       messages: 
       output: 
       stacktrace: 
@@ -4480,8 +4480,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_InvalidEnumValue_ThrowsAndDefaults]
       name: Deserialize_InvalidEnumValue_ThrowsAndDefaults
       fullName: Neoserialization.V4.FailureTests.Deserialize_InvalidEnumValue_ThrowsAndDefaults
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1297107
       messages: 
       output: 
       stacktrace: 
@@ -4497,8 +4497,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_MalformedArray_ThrowsException]
       name: Deserialize_MalformedArray_ThrowsException
       fullName: Neoserialization.V4.FailureTests.Deserialize_MalformedArray_ThrowsException
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1267848
       messages: 
       output: 
       stacktrace: 
@@ -4514,11 +4514,15 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_MissingAsset_Throws]
       name: Deserialize_MissingAsset_Throws
       fullName: Neoserialization.V4.FailureTests.Deserialize_MissingAsset_Throws
-      resultStatus: 0
-      duration: 0
-      messages: 
+      resultStatus: 2
+      duration: 0.1419156
+      messages: "  Expected: instance of <UnityPlus.Serialization.UPSMemberResolutionException>\r\n 
+        But was:  <UnityPlus.Serialization.UPSSerializationException>\r\n"
       output: 
-      stacktrace: 
+      stacktrace: 'at Neoserialization.V4.FailureTests.Deserialize_MissingAsset_Throws
+        () [0x00028] in E:\GIT\UnityPlus\UnityPlus\Assets\Tests\EditMode\Serialization_v4\FailureTests.cs:183
+
+'
       notRunnable: 0
       ignoredOrSkipped: 0
       description: 
@@ -4531,8 +4535,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_MissingMember_Ignored]
       name: Deserialize_MissingMember_Ignored
       fullName: Neoserialization.V4.FailureTests.Deserialize_MissingMember_Ignored
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1308713
       messages: 
       output: 
       stacktrace: 
@@ -4548,8 +4552,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_MissingReference_ThrowsSpecificException]
       name: Deserialize_MissingReference_ThrowsSpecificException
       fullName: Neoserialization.V4.FailureTests.Deserialize_MissingReference_ThrowsSpecificException
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1280109
       messages: 
       output: 
       stacktrace: 
@@ -4565,8 +4569,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_MultiDimensionalArray_WrongLengths_Throws]
       name: Deserialize_MultiDimensionalArray_WrongLengths_Throws
       fullName: Neoserialization.V4.FailureTests.Deserialize_MultiDimensionalArray_WrongLengths_Throws
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1261302
       messages: 
       output: 
       stacktrace: 
@@ -4582,8 +4586,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_StrictWrapper_ExpectsNoWrapper_GivenWrapper_Throws]
       name: Deserialize_StrictWrapper_ExpectsNoWrapper_GivenWrapper_Throws
       fullName: Neoserialization.V4.FailureTests.Deserialize_StrictWrapper_ExpectsNoWrapper_GivenWrapper_Throws
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.135058
       messages: 
       output: 
       stacktrace: 
@@ -4599,8 +4603,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_StrictWrapper_MissingMetadata_Throws]
       name: Deserialize_StrictWrapper_MissingMetadata_Throws
       fullName: Neoserialization.V4.FailureTests.Deserialize_StrictWrapper_MissingMetadata_Throws
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1231181
       messages: 
       output: 
       stacktrace: 
@@ -4616,8 +4620,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/FailureTests/[EditMode][Neoserialization.V4.FailureTests.Deserialize_WrongDataType_ThrowsException]
       name: Deserialize_WrongDataType_ThrowsException
       fullName: Neoserialization.V4.FailureTests.Deserialize_WrongDataType_ThrowsException
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1251546
       messages: 
       output: 
       stacktrace: 
@@ -5221,9 +5225,9 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/[EditMode][Neoserialization.V4.StructureValidationTests][suite]
       name: StructureValidationTests
       fullName: Neoserialization.V4.StructureValidationTests
-      resultStatus: 0
-      duration: 0
-      messages: 
+      resultStatus: 2
+      duration: 2.1340573
+      messages: One or more child tests had errors
       output: 
       stacktrace: 
       notRunnable: 0
@@ -5237,8 +5241,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Assets_RoundTrip]
       name: Assets_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.Assets_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1337879
       messages: 
       output: 
       stacktrace: 
@@ -5254,8 +5258,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.BoxedPrimitives_RoundTrip]
       name: BoxedPrimitives_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.BoxedPrimitives_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1298776
       messages: 
       output: 
       stacktrace: 
@@ -5271,8 +5275,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.BoxedStructs_RoundTrip]
       name: BoxedStructs_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.BoxedStructs_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1290762
       messages: 
       output: 
       stacktrace: 
@@ -5288,8 +5292,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Class_RoundTrip]
       name: Class_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.Class_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.132329
       messages: 
       output: 
       stacktrace: 
@@ -5305,11 +5309,29 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Collections_RoundTrip]
       name: Collections_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.Collections_RoundTrip
-      resultStatus: 0
-      duration: 0
-      messages: 
+      resultStatus: 2
+      duration: 0.1443371
+      messages: "  Serialized data did not match expected shape: (a):{{3}}\r\n- $id
+        = \"4fe48d3d-93ec-4110-92b0-0b2036e0344c\" (str)\r\n- lengths = {{2}}\r\n-
+        - $id = \"065e8a0d-91ed-42e8-8009-b5a3f9c89c01\" (str)\r\n- - value = [[2]]\r\n-
+        - - 0 = 2 (i64)\r\n- - - 1 = 2 (i64)\r\n- values = {{2}}\r\n- - $id = \"f2e061c3-7b08-42c8-b9bc-52f2b16e0926\"
+        (str)\r\n- - value = [[4]]\r\n- - - 0 = 1 (i64)\r\n- - - 1 = 2 (i64)\r\n-
+        - - 2 = 3 (i64)\r\n- - - 3 = 4 (i64)\r\n : (e):{{2}}\r\n- $id = \"\" (str)\r\n-
+        value = {{2}}\r\n- - lengths = [[2]]\r\n- - - 0 = 2 (i64)\r\n- - - 1 = 2
+        (i64)\r\n- - values = [[4]]\r\n- - - 0 = 1 (i64)\r\n- - - 1 = 2 (i64)\r\n-
+        - - 2 = 3 (i64)\r\n- - - 3 = 4 (i64)\r\n\r\n  Expected and actual are both
+        <UnityPlus.Serialization.SerializedObject>\r\n"
       output: 
-      stacktrace: 
+      stacktrace: 'at Neoserialization.Tests.SerializationTestUtils.AssertRoundTrip[T]
+        (T original, UnityPlus.Serialization.SerializedData expectedData, UnityPlus.Serialization.ContextKey
+        context, UnityPlus.Serialization.SerializationConfiguration config, System.Action`2[T1,T2]
+        customAssert) [0x00038] in E:\GIT\UnityPlus\UnityPlus\Assets\Tests\EditMode\Serialization_v4\SerializationTestUtils.cs:110
+
+        at
+        Neoserialization.V4.StructureValidationTests.Collections_RoundTrip () [0x0041a]
+        in E:\GIT\UnityPlus\UnityPlus\Assets\Tests\EditMode\Serialization_v4\StructureValidationTests.cs:230
+
+'
       notRunnable: 0
       ignoredOrSkipped: 0
       description: 
@@ -5322,11 +5344,39 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.CollectionsRef_RoundTrip]
       name: CollectionsRef_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.CollectionsRef_RoundTrip
-      resultStatus: 0
-      duration: 0
-      messages: 
-      output: 
-      stacktrace: 
+      resultStatus: 2
+      duration: 0.1334103
+      messages: "UnityPlus.Serialization.UPSDeferredDeadlockException : Circular
+        Dependency Deadlock: 2 items could not be resolved.\n- Operation: Deferred
+        Deadlock \n- Descriptor:  \n- Path:  "
+      output: '{{1}}
+
+        - $ref = "f437d356-e876-48c0-b827-1139c972959f" (str)
+
+
+
+'
+      stacktrace: "  at UnityPlus.Serialization.StackMachineDriver.ProcessDeferredQueue
+        (System.Int64 timeBudgetTicks) [0x0039d] in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\_UnityPlus.Serialization\\StackMachineDriver.cs:255
+        \r\n  at UnityPlus.Serialization.StackMachineDriver.Tick (System.Single timeBudgetMs)
+        [0x00088] in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\_UnityPlus.Serialization\\StackMachineDriver.cs:68
+        \r\n  at UnityPlus.Serialization.SerializationUnit.Deserialize[T] (UnityPlus.Serialization.ContextKey
+        context, UnityPlus.Serialization.SerializedData data, UnityPlus.Serialization.IForwardReferenceMap
+        l, UnityPlus.Serialization.SerializationConfiguration config) [0x00045] in
+        E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\_UnityPlus.Serialization\\SerializationUnit.cs:113
+        \r\n  at UnityPlus.Serialization.SerializationUnit.Deserialize[T] (UnityPlus.Serialization.ContextKey
+        context, UnityPlus.Serialization.SerializedData data, UnityPlus.Serialization.SerializationConfiguration
+        config) [0x00000] in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\_UnityPlus.Serialization\\SerializationUnit.cs:95
+        \r\n  at Neoserialization.Tests.SerializationTestUtils.AssertRoundTrip[T]
+        (T original, UnityPlus.Serialization.SerializedData expectedData, UnityPlus.Serialization.ContextKey
+        context, UnityPlus.Serialization.SerializationConfiguration config, System.Action`2[T1,T2]
+        customAssert) [0x0007b] in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\Tests\\EditMode\\Serialization_v4\\SerializationTestUtils.cs:113
+        \r\n  at Neoserialization.V4.StructureValidationTests.CollectionsRef_RoundTrip
+        () [0x0009a] in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\Tests\\EditMode\\Serialization_v4\\StructureValidationTests.cs:541
+        \r\n  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)\r\n 
+        at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags
+        invokeAttr, System.Reflection.Binder binder, System.Object[] parameters,
+        System.Globalization.CultureInfo culture) [0x0006a] in <40c82fbb8a9645d5a6c0bfc1e0fa6dfd>:0 "
       notRunnable: 0
       ignoredOrSkipped: 0
       description: 
@@ -5339,8 +5389,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Delegates_RoundTrip]
       name: Delegates_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.Delegates_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1314528
       messages: 
       output: 
       stacktrace: 
@@ -5356,8 +5406,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.NullablePrimitives_RoundTrip]
       name: NullablePrimitives_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.NullablePrimitives_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1363874
       messages: 
       output: 
       stacktrace: 
@@ -5373,8 +5423,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Polymorphism_RoundTrip]
       name: Polymorphism_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.Polymorphism_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1279901
       messages: 
       output: 
       stacktrace: 
@@ -5390,8 +5440,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Primitives_RoundTrip]
       name: Primitives_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.Primitives_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1703199
       messages: 
       output: 
       stacktrace: 
@@ -5407,8 +5457,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.References_RoundTrip]
       name: References_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.References_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1392812
       messages: 
       output: 
       stacktrace: 
@@ -5424,8 +5474,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.References_SerializeMany_RoundTrip]
       name: References_SerializeMany_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.References_SerializeMany_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1340477
       messages: 
       output: 
       stacktrace: 
@@ -5441,8 +5491,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.References_WithCustomReferenceMap_RoundTrip]
       name: References_WithCustomReferenceMap_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.References_WithCustomReferenceMap_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1275641
       messages: 
       output: 
       stacktrace: 
@@ -5458,8 +5508,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.Serialization_Dictionary_Asset]
       name: Serialization_Dictionary_Asset
       fullName: Neoserialization.V4.StructureValidationTests.Serialization_Dictionary_Asset
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.1317258
       messages: 
       output: 
       stacktrace: 
@@ -5475,8 +5525,8 @@ MonoBehaviour:
       uniqueId: EditMode.dll/Neoserialization/V4/StructureValidationTests/[EditMode][Neoserialization.V4.StructureValidationTests.UnityTypes_RoundTrip]
       name: UnityTypes_RoundTrip
       fullName: Neoserialization.V4.StructureValidationTests.UnityTypes_RoundTrip
-      resultStatus: 0
-      duration: 0
+      resultStatus: 1
+      duration: 0.2258785
       messages: 
       output: 
       stacktrace: 
@@ -7101,13 +7151,87 @@ MonoBehaviour:
       - Uncategorized
       parentId: 1101
       parentUniqueId: EditMode.dll/UnityPlus/Tests/[EditMode][UnityPlus.Tests.PlayerLoopCompilerTests][suite]
-    m_ResultText: PlayerLoopCompilerTests (0,133s)
-    m_ResultStacktrace: 
+    - id: 1108
+      uniqueId: EditMode.dll/UnityPlus/Tests/PlayerLoopCompilerTests/[EditMode][UnityPlus.Tests.PlayerLoopCompilerTests.Compiler_ThrowsOnRawUnityType]
+      name: Compiler_ThrowsOnRawUnityType
+      fullName: UnityPlus.Tests.PlayerLoopCompilerTests.Compiler_ThrowsOnRawUnityType
+      resultStatus: 0
+      duration: 0
+      messages: 
+      output: 
+      stacktrace: 
+      notRunnable: 0
+      ignoredOrSkipped: 0
+      description: 
+      isSuite: 0
+      categories:
+      - Uncategorized
+      parentId: 1101
+      parentUniqueId: EditMode.dll/UnityPlus/Tests/[EditMode][UnityPlus.Tests.PlayerLoopCompilerTests][suite]
+    - id: 1109
+      uniqueId: EditMode.dll/UnityPlus/Tests/[EditMode][UnityPlus.Tests.PlayerLoopManagerTests][suite]
+      name: PlayerLoopManagerTests
+      fullName: UnityPlus.Tests.PlayerLoopManagerTests
+      resultStatus: 0
+      duration: 0
+      messages: 
+      output: 
+      stacktrace: 
+      notRunnable: 0
+      ignoredOrSkipped: 0
+      description: 
+      isSuite: 1
+      categories: []
+      parentId: 1189
+      parentUniqueId: EditMode.dll/UnityPlus/[EditMode][UnityPlus.Tests][suite]
+    - id: 1110
+      uniqueId: EditMode.dll/UnityPlus/Tests/PlayerLoopManagerTests/[EditMode][UnityPlus.Tests.PlayerLoopManagerTests.Manager_DiscoversClassSystems]
+      name: Manager_DiscoversClassSystems
+      fullName: UnityPlus.Tests.PlayerLoopManagerTests.Manager_DiscoversClassSystems
+      resultStatus: 0
+      duration: 0
+      messages: 
+      output: 
+      stacktrace: 
+      notRunnable: 0
+      ignoredOrSkipped: 0
+      description: 
+      isSuite: 0
+      categories:
+      - Uncategorized
+      parentId: 1109
+      parentUniqueId: EditMode.dll/UnityPlus/Tests/[EditMode][UnityPlus.Tests.PlayerLoopManagerTests][suite]
+    m_ResultText: "Collections_RoundTrip (0,144s)\n---\nSerialized data did not match
+      expected shape: (a):{{3}}\r\n- $id = \"4fe48d3d-93ec-4110-92b0-0b2036e0344c\"
+      (str)\r\n- lengths = {{2}}\r\n- - $id = \"065e8a0d-91ed-42e8-8009-b5a3f9c89c01\"
+      (str)\r\n- - value = [[2]]\r\n- - - 0 = 2 (i64)\r\n- - - 1 = 2 (i64)\r\n- values
+      = {{2}}\r\n- - $id = \"f2e061c3-7b08-42c8-b9bc-52f2b16e0926\" (str)\r\n- -
+      value = [[4]]\r\n- - - 0 = 1 (i64)\r\n- - - 1 = 2 (i64)\r\n- - - 2 = 3 (i64)\r\n-
+      - - 3 = 4 (i64)\r\n : (e):{{2}}\r\n- $id = \"\" (str)\r\n- value = {{2}}\r\n-
+      - lengths = [[2]]\r\n- - - 0 = 2 (i64)\r\n- - - 1 = 2 (i64)\r\n- - values =
+      [[4]]\r\n- - - 0 = 1 (i64)\r\n- - - 1 = 2 (i64)\r\n- - - 2 = 3 (i64)\r\n- -
+      - 3 = 4 (i64)\r\n\r\n  Expected and actual are both <UnityPlus.Serialization.SerializedObject>\n---\nat
+      Neoserialization.Tests.SerializationTestUtils.AssertRoundTrip[T] (T original,
+      UnityPlus.Serialization.SerializedData expectedData, UnityPlus.Serialization.ContextKey
+      context, UnityPlus.Serialization.SerializationConfiguration config, System.Action`2[T1,T2]
+      customAssert) [0x00038] in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\Tests\\EditMode\\Serialization_v4\\SerializationTestUtils.cs:110\nat
+      Neoserialization.V4.StructureValidationTests.Collections_RoundTrip () [0x0041a]
+      in E:\\GIT\\UnityPlus\\UnityPlus\\Assets\\Tests\\EditMode\\Serialization_v4\\StructureValidationTests.cs:230"
+    m_ResultStacktrace: 'at Neoserialization.Tests.SerializationTestUtils.AssertRoundTrip[T]
+      (T original, UnityPlus.Serialization.SerializedData expectedData, UnityPlus.Serialization.ContextKey
+      context, UnityPlus.Serialization.SerializationConfiguration config, System.Action`2[T1,T2]
+      customAssert) [0x00038] in E:\GIT\UnityPlus\UnityPlus\Assets\Tests\EditMode\Serialization_v4\SerializationTestUtils.cs:110
+
+      at
+      Neoserialization.V4.StructureValidationTests.Collections_RoundTrip () [0x0041a]
+      in E:\GIT\UnityPlus\UnityPlus\Assets\Tests\EditMode\Serialization_v4\StructureValidationTests.cs:230
+
+'
     m_TestListState:
-      scrollPos: {x: 0, y: 385}
-      m_SelectedIDs: 5606e15e
-      m_LastClickedID: 1591805526
-      m_ExpandedIDs: ee885b8018b7a58097138987fb3f93892026c08e05135a8fcebbdc90436c61936ae00595ad608d96cc856f9aedc39d9bda46919c4a4bc2a03daec8abeba168ad6f3e92b2dcfc56b45b969fb5a7da5dbd651ad6bdf70309c40ec433c4baa0dacb0a5fded7d6d190dba2b77edce9a53ae2fa56d200f4075102f6a283050e41801750b8d623dcd9b527b2b38c2b0407f42bf580f53a51452a3c020566448b9bc44689de525c5606e15e4edece62463b4e6458bcc369fb2cbd6ae625256db58db36f75c8ae743b2591793fea547b4b5ea47c5538167d41ea8f7e6e2ff87fffffff7f
+      scrollPos: {x: 0, y: 365}
+      m_SelectedIDs: 631b06d1
+      m_LastClickedID: -788128925
+      m_ExpandedIDs: ee885b8018b7a58097138987fb3f93898f58c38dfe48d58d2026c08e05135a8fcebbdc90436c61936ae00595ad608d96cc856f9aedc39d9b7370029cda46919cb4c0089e4a4bc2a03daec8abeba168ad6f3e92b2dcfc56b45b969fb5a7da5dbd651ad6bdf70309c40ec433c4baa0dacb0a5fded7d6d190dba2b77edce9a53ae2fbeebcf6fa56d200f4075102f6a283053cc84d0c0e41801750b8d623dcd9b527b2b38c2b0407f42bf580f53a51452a3c02056644342887468b9bc446980ff54b89de525c5606e15e4edece62463b4e6458bcc369fb2cbd6aafc7e06ce625256db58db36f75c8ae743b2591793fea547b4b5ea47c5538167d41ea8f7e6e2ff87fffffff7f
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 

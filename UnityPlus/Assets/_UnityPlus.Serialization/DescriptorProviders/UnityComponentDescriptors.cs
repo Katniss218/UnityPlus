@@ -6,7 +6,10 @@ namespace UnityPlus.Serialization.DescriptorProviders
     public static class UnityComponentDescriptors
     {
         [MapsInheritingFrom( typeof( GameObject ) )]
-        private static IDescriptor ProvideGameObject() => new GameObjectDescriptor();
+        private static IDescriptor ProvideGameObject() => new GameObjectDescriptor( includeChildren: true );
+
+        [MapsInheritingFrom( typeof( GameObject ), ContextType = typeof( Ctx.GameObject.NoChildren ) )]
+        private static IDescriptor ProvideGameObject_NoChildren() => new GameObjectDescriptor( includeChildren: false );
 
         // --- BASE ---
 
